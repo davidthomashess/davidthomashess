@@ -39,7 +39,7 @@ even to those unfamiliar with the underlying technology stack.
 
 ---
 
-### » [Resume Website](https://github.com/davidthomashess/resume)
+### » [Resume Website](https://davidhess.me)
 
 A responsive résumé website featuring dynamic orientation adjustments
 and intuitive navigation.
