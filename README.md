@@ -40,12 +40,10 @@ even to those unfamiliar with the underlying technology stack.
 ---
 
 
-### » <a href="[https://example.com](https://davidhess.me)" target="_blank" rel="noopener noreferrer">Resume Website</a>
+### » <a href="[https://example.com](https://davidhess.me)" rel="noopener noreferrer">Resume Website</a>
 
 A responsive résumé website featuring dynamic orientation adjustments
 and intuitive navigation.
-
-<a href="[https://example.com](https://davidhess.me)" target="_blank" rel="noopener noreferrer">Resume Website</a>
 
 ![TypeScript](https://img.shields.io/badge/lang-TypeScript-92c3cf?labelColor=384c50&style=flat-square)
 ![React.js](https://img.shields.io/badge/library-React.js-92c3cf?labelColor=384c50&style=flat-square)
