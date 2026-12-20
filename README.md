@@ -39,8 +39,7 @@ even to those unfamiliar with the underlying technology stack.
 
 ---
 
-
-### » <a href="[https://example.com](https://davidhess.me)" rel="noopener noreferrer">Resume Website</a>
+### » [Resume Website](https://davidhess.me)
 
 A responsive résumé website featuring dynamic orientation adjustments
 and intuitive navigation.
