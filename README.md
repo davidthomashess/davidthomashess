@@ -1,7 +1,4 @@
-
-I build solutions that exceed requirements and are well documented.
-I strive to make complex technical solutions understandable and accessible,
-even to those unfamiliar with the underlying technology stack.
+I build solutions that aggregate and display meaningful information at scale. I strive to create simple solutions to address complex issues that are difficult to identify from millions of records across a variety of data sources.
 
 ---
 
